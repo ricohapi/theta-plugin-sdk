@@ -1,1 +1,19 @@
+pluginManagement {
+    repositories {
+        google()
+        mavenCentral()
+        gradlePluginPortal()
+    }
+}
+
+dependencyResolutionManagement {
+    repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPOS)
+    repositories {
+        google()
+        mavenCentral()
+        maven { url = 'https://github.com/ricohapi/theta-plugin-library/raw/master/repository' }
+    }
+}
+
+rootProject.name = 'theta-plugin-sdk'
 include ':app'

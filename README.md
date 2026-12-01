@@ -1,6 +1,6 @@
 # RICOH THETA Plug-in SDK
 
-Version: 3.2.0
+Version: 3.3.0
 
 > [!NOTE]  
 > If you have any questions or encounter any issues, please visit [Discussions](https://github.com/ricohapi/awesome-theta/discussions?discussions_q=) and create a new discussion thread.
@@ -57,17 +57,18 @@ This SDK has been confirmed under the following conditions.
 
 #### Operating System
 
-* Windows 11 Version 23H2
-* macOS Version 14 Sonoma
+* Windows 11
 
 #### Development environment
 
-* Android&trade; Studio Meerkat | 2024.3.1
-* Android Gradle Plugin Version 8.9.0
-* Gradle Version 8.11.1
-* compileSdkVersion 34
-* minSdkVersion 26
-* targetSdkVersion 29
+* Android&trade; Studio (a version that supports Android Gradle Plugin 9.5)
+* JDK 17 or later (the JDK bundled with Android&trade; Studio is recommended)
+* Android Gradle Plugin Version 9.5.1
+* Gradle Version 9.8.2
+* compileSdk 36
+* minSdk 25
+* targetSdk 29
+* [RICOH THETA Plug-in Library](https://github.com/ricohapi/theta-plugin-library) Version 4.1.0
 
 <a name="contents"></a>
 ## Contents of the SDK
